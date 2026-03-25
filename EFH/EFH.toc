@@ -1,0 +1,10 @@
+## Interface: 110100
+## Title: EFH — Escape from Hallowfall
+## Notes: A mini-game addon — Escape from Hallowfall
+## Author: Ahani
+## Version: 0.1.0
+## SavedVariables: EFHDB
+
+EFH.lua
+Core.lua
+UI.lua
